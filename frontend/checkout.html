@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Checkout</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+<body class="product-page">
+
+<div class="navbar">
+
+  <h2>
+    Ecommerce
+  </h2>
+
+  <div>
+
+    <a href="index.html">
+      Home
+    </a>
+
+    <a href="cart.html">
+      Cart
+    </a>
+
+  </div>
+
+</div>
+
+<div class="checkout-page">
+
+  <div class="checkout-header">
+
+    <h1>CHECKOUT</h1>
+
+    <p>Complete your order</p>
+
+  </div>
+
+  <div class="checkout-layout">
+
+    <!-- LEFT -->
+
+    <div class="checkout-left">
+
+      <h2>📍 SHIPPING DETAILS</h2>
+
+      <input
+        type="text"
+        placeholder="Full Name"
+        id="name"
+      >
+
+      <input
+        type="text"
+        placeholder="Address"
+        id="address"
+      >
+
+      <input
+        type="text"
+        placeholder="City"
+        id="city"
+      >
+
+      <input
+        type="text"
+        placeholder="Pincode"
+        id="pincode"
+      >
+
+      <h2>💳 PAYMENT METHOD</h2>
+
+      <select id="payment">
+
+        <option>
+          Cash On Delivery
+        </option>
+
+        <option>
+          UPI
+        </option>
+
+        <option>
+          Card
+        </option>
+
+      </select>
+
+      <button
+        onclick="placeOrder()"
+        class="place-order-btn"
+      >
+        PLACE ORDER
+      </button>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="checkout-right">
+
+      <h2>👜 ORDER SUMMARY</h2>
+
+      <div id="orderItems"></div>
+
+      <div class="summary-total">
+
+        <span>Total</span>
+
+        <span id="checkoutTotal">
+          ₹0
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="checkout.js"></script>
+
+</body>
+
+</html>

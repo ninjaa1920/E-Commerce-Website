@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <div class="logo">
+
+        <span class="logo-icon">✦</span>
+
+        LUXE ADMIN
+
+    </div>
+
+    <button
+    onclick="logoutAdmin()"
+    class="logout-btn">
+
+        Logout
+
+    </button>
+
+</div>
+
+<div class="admin-page">
+
+    <div class="dust dust1"></div>
+    <div class="dust dust2"></div>
+    <div class="dust dust3"></div>
+    <div class="dust dust4"></div>
+    <div class="dust dust5"></div>
+    <div class="dust dust6"></div>
+    <div class="dust dust7"></div>
+    <div class="dust dust8"></div>
+
+    <div class="admin-form-card">
+
+        <h1 class="admin-heading">
+            PRODUCT MANAGEMENT
+        </h1>
+
+        <div class="gold-line"></div>
+
+        <form id="productForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Product Name"
+            >
+
+            <input
+                type="number"
+                id="price"
+                placeholder="Price"
+            >
+
+            <input
+                type="text"
+                id="image"
+                placeholder="Image URL"
+            >
+
+            <textarea
+                id="description"
+                placeholder="Description">
+            </textarea>
+
+            <button type="submit">
+                Save Product
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="products-section">
+
+        <h2>
+            ALL PRODUCTS
+        </h2>
+
+        <div class="gold-line"></div>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Products"
+        >
+
+        <div id="products"></div>
+
+    </div>
+
+</div>
+
+<script src="adminDashboard.js"></script>
+
+</body>
+
+</html>
